@@ -1,0 +1,58 @@
+name: Bug report
+description: Something in Red Flag Scanner does not behave as documented.
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. This app is satire and does not call real social networks or an AI model. A "wrong" roast is usually working as designed; a crash, a failed request, or a broken page is a bug.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Photo upload
+        - Profile scan
+        - Compare
+        - Share / export / /r/:id
+        - History or stats
+        - API or server
+        - Local setup
+        - Deployment
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the API and the Vite dev server
+        2. Open http://localhost:5173
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Node version, OS, and browser. Say whether this is local dev or a deployed site.
+      placeholder: Node 22, macOS, Chrome; local dev
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Paste relevant API or browser errors. Remove anything that looks like a secret.
+    validations:
+      required: false

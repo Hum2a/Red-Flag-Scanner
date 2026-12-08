@@ -1,5 +1,7 @@
 # Red Flag Scanner — Project Plan
 
+> **Historical roadmap, March 2026.** The shipped app does not call a vision model and does not use Instagram login. Photos are scored with `sharp`, and usernames are hashed against a local joke list. For the current design, read the [README](README.md), [docs/architecture.md](docs/architecture.md), and [docs/agents.md](docs/agents.md). The text below is the original plan and is kept on purpose.
+
 A satirical web app that analyzes photos or Instagram profiles and generates "red flags" using AI. Built with React + Vite + Tailwind (frontend) and Node.js (backend).
 
 ---

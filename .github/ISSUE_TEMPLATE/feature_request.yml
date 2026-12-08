@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest a change that fits the satirical scanner.
+title: "feat: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Red Flag Scanner stays local and rule-based on purpose. It does not log into Instagram, TikTok, or X, and it does not send photos to an AI API. Ideas that need those services are unlikely to land.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is awkward or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change, and how would someone use it?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other approaches you considered.
+    validations:
+      required: false
