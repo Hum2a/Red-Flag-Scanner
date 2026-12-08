@@ -1,5 +1,7 @@
 # Red Flag Scanner — Agent Instructions
 
+> **Original brief.** The app no longer uses a vision model or Instagram OAuth. Current instructions are in [docs/agents.md](../docs/agents.md). This file is kept so the earlier direction is not thrown away. Where the two disagree, `docs/agents.md` and the code win.
+
 ## Project Overview
 
 Red Flag Scanner is a satirical web app that analyzes photos or Instagram profiles and generates "red flags" using AI. It uses React + Vite + Tailwind on the frontend and Node.js on the backend.

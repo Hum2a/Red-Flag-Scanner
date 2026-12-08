@@ -31,7 +31,7 @@ This project is a **Vite + React** frontend and a **Node + Express** API in `ser
    |-----|----------------|
    | `NODE_ENV` | `production` |
    | `PORT` | Leave unset; Render injects `PORT`. The app already uses `process.env.PORT`. |
-   | `FRONTEND_URL` | Your static site origin only, e.g. `https://your-app-name.onrender.com` — must match the browser origin **exactly** (scheme + host, no path). Used by CORS in `server/src/index.ts`. |
+   | `FRONTEND_URL` | Your static site origin only, e.g. `https://red-flag-scanner.onrender.com` — must match the browser origin **exactly** (scheme + host, no path). Used by CORS in `server/src/index.ts`. |
    | `DATABASE_PATH` | Optional. Default without it: `data/scanner.db` under the service working directory. See [SQLite and persistence](#sqlite-and-persistence) below. |
 
 5. Deploy and copy the service URL (e.g. `https://red-flag-scanner-api.onrender.com`). You will use it in the next step.
@@ -77,7 +77,7 @@ Or define the same in `render.yaml` (see [Optional Blueprint](#optional-blueprin
 After the static site has its final URL:
 
 1. Open the **Web Service** → **Environment**.
-2. Set `FRONTEND_URL` to that URL (e.g. `https://your-static-site.onrender.com`).
+2. Set `FRONTEND_URL` to that URL (e.g. `https://red-flag-scanner.onrender.com`).
 3. **Save**; Render will redeploy the API.
 
 If `FRONTEND_URL` does not match the site you open in the browser, the browser will block API requests (CORS).
